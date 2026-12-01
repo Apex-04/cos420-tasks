@@ -5,6 +5,9 @@ import { ChangeType } from "./components/ChangeType";
 import { RevealAnswer } from "./components/RevealAnswer";
 import { TwoDice } from "./components/TwoDice";
 import { Counter } from "./components/Counter";
+import { DoubleHalf } from "./bad-components/DoubleHalf";
+import { ColoredBox } from "./bad-components/ColoredBox";
+import { ChooseTeam } from "./bad-components/ChooseTeam";
 
 function App(): React.JSX.Element {
     return (
@@ -19,10 +22,22 @@ function App(): React.JSX.Element {
                 <li>Item Two</li>
                 <li>Item Three</li>
             </ul>
-        <Button onClick={() => { console.log("Hello World!") }}>
+            <Button
+                onClick={() => {
+                    console.log("Hello World!");
+                }}
+            >
                 Log Hello World
             </Button>
             <div style={{ backgroundColor: "red" }}>Red Background Element</div>
+            <hr></hr>
+            <DoubleHalf></DoubleHalf>
+            <hr></hr>
+            <ChooseTeam></ChooseTeam>
+            <hr></hr>
+            <ColoredBox></ColoredBox>
+            <hr></hr>
+            <Counter></Counter>
             <hr />
             <Counter />
             <hr />
